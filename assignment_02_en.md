@@ -4,7 +4,6 @@ title: "Week 02 Assignment — Mini Shopping Mall Search"
 class: text-center
 transition: slide-left
 ---
-
 # Week 02 Assignment
 
 Mini Shopping Mall — Product Search
@@ -22,9 +21,10 @@ Korea University Sejong Campus, Dept. of Computer Science & Software
 > **Important:** LMS may experience issues near the deadline. Submit by **Sunday** at the latest to avoid problems. Late submissions due to system errors **will not be excused** — meeting the deadline is the student's responsibility.
 
 ---
+
 layout: two-cols
 layoutClass: gap-8
----
+------------------
 
 # Problem
 
@@ -46,11 +46,11 @@ Build a **mini shopping mall** web app where users can search for products. Impl
 
 Load a product list (1,000+ items with id, name, category, price) and implement **3 search methods**:
 
-| Search Method | How It Works | Complexity |
-|---------------|-------------|-----------|
-| ID Lookup | `dict[product_id]` | O(1) |
-| Name Search | Scan all products sequentially | O(n) |
-| Duplicate Detection | Find products with the same name (nested loops) | O(n²) |
+| Search Method       | How It Works                                    | Complexity |
+| ------------------- | ----------------------------------------------- | ---------- |
+| ID Lookup           | `dict[product_id]`                            | O(1)       |
+| Name Search         | Scan all products sequentially                  | O(n)       |
+| Duplicate Detection | Find products with the same name (nested loops) | O(n²)     |
 
 ---
 
@@ -65,12 +65,12 @@ Load a product list (1,000+ items with id, name, category, price) and implement 
 
 ### 3. API Endpoints
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| `GET` | `/search/id?id=123` | O(1) lookup by product ID |
-| `GET` | `/search/name?q=keyword` | O(n) linear name search |
-| `GET` | `/search/duplicates` | O(n²) duplicate detection |
-| `GET` | `/` | Serve the frontend page |
+| Method  | Endpoint                   | Description                |
+| ------- | -------------------------- | -------------------------- |
+| `GET` | `/search/id?id=123`      | O(1) lookup by product ID  |
+| `GET` | `/search/name?q=keyword` | O(n) linear name search    |
+| `GET` | `/search/duplicates`     | O(n²) duplicate detection |
+| `GET` | `/`                      | Serve the frontend page    |
 
 ---
 
@@ -143,11 +143,11 @@ week02_assignment/
 
 # Grading Criteria
 
-| Criteria | Weight |
-|----------|--------|
-| Web app runs and works correctly | 20% |
-| Algorithm requirements fully implemented | 40% |
-| Report (2 pages max, font size 11+) | 40% |
+| Criteria                                 | Weight |
+| ---------------------------------------- | ------ |
+| Web app runs and works correctly         | 20%    |
+| Algorithm requirements fully implemented | 40%    |
+| Report (2 pages max, font size 11+)      | 40%    |
 
 > **Notice:** Assignment content may appear on **written exams**. If there is a significant discrepancy between your assignment results and your exam performance, a **grade penalty** may apply.
 
